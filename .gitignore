@@ -1,0 +1,18 @@
+# Render output
+output/
+*.tmp
+
+# Converted photo intermediates
+*_view.jpg
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Node
+node_modules/
+
+# OS
+Thumbs.db
+.DS_Store
